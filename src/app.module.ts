@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
-// import { AppointmentModule } from './appointment/appointment.module';
-// import { Appointment } from './appointment/appointment.entity';
+import { AppointmentModule } from './appointment/appointment.module';
+import { Appointment } from './appointment/appointment.entity';
 @Module({
   imports: [
     TypeOrmModule.forRoot({
@@ -15,7 +15,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       synchronize: true,
     }),
     TypeOrmModule.forFeature([Appointment]),
-    // AppointmentModule,
+    AppointmentModule,
   ],
 })
 export class AppModule {}
